@@ -1,13 +1,16 @@
 # Color Detection Project
 
-## Description
-The Color Detection Project is a Python-based application that identifies colors in images using computer vision.
+## Project Description
+A Python-based Color Detection application that identifies colors in images using OpenCV.
 
 ## Features
-- Detect colors from images.
-- Display RGB values.
-- Show selected color preview.
-- Interactive mouse-based color selection.
+- Interactive mouse-based color detection.
+- Automatic color name identification.
+- RGB value detection.
+- HSV value detection.
+- Color preview box.
+- Interactive RGB sliders.
+- Real-time RGB color preview.
 
 ## Technologies Used
 - Python
@@ -15,13 +18,24 @@ The Color Detection Project is a Python-based application that identifies colors
 - NumPy
 - Pandas
 
-## How to Run
-1. Install the required libraries.
-2. Open the project folder in VS Code.
-3. Run `python color_detection.py`.
+## Project Files
+- color_detection.py – Main Python application.
+- colors.csv – Color dataset.
+- image.jpg – Main input image.
+- sample.png – Sample image.
+- README.md – Project documentation.
 
-## Output
-The application displays an image and identifies the selected pixel's color and RGB values.
+## Installation
+Install the required libraries:
+
+```bash
+pip install opencv-python numpy pandas
+```
+
+## How to Run
+```bash
+python color_detection.py
+```
 
 ## Author
 Anjana Chakrala
